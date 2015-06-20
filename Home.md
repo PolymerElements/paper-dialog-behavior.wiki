@@ -1,4 +1,4 @@
-function pageNavi(o) {
+``function pageNavi(o) {
     var m = location.href,
         l = m.indexOf("/search/label/") != -1,
         a = l ? m.substr(m.indexOf("/search/label/") + 14, m.length) : "";
